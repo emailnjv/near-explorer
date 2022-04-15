@@ -5,13 +5,13 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "typecheck": "tsc --noEmit",
-    "dev": "nodemon src/index.ts",
-    "dev:testnet": "dotenv -c -e ../testnet.env -- npm run dev",
-    "dev:mainnet": "dotenv -c -e ../mainnet.env -- npm run dev",
-    "build": "tsc",
-    "start": "node build/backend/src/index.js",
-    "start:testnet": "dotenv -c -e ../testnet.env -- npm run start",
-    "start:mainnet": "dotenv -c -e ../mainnet.env -- npm run start"
+    "dev": "node init && nodemon src/index.ts",
+    "dev:testnet": "node init && dotenv -c -e ../testnet.env -- npm run dev",
+    "dev:mainnet": "node init && dotenv -c -e ../mainnet.env -- npm run dev",
+    "build": "node init && tsc",
+    "start": "node init && node build/backend/src/index.js",
+    "start:testnet": "node init && dotenv -c -e ../testnet.env -- npm run start",
+    "start:mainnet": "node init && dotenv -c -e ../mainnet.env -- npm run start"
   },
   "repository": {
     "type": "git",
