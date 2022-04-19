@@ -71,3 +71,4 @@ frontend/cypress/screenshots
 
 # local nvironment files
 *.env.local
+config.bat
